@@ -16,11 +16,14 @@
     <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
     <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon" />
+    <script src="js/menu.js" defer="defer"></script>
+    <script src="js/buscador.js" defer="defer"></script>
 </head>
 
 <body>
     <header>
-                <h1><a href="index.html">LaVuelta2026</a></h1>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false"> ☰</button>
 
 
         <nav>
@@ -34,90 +37,101 @@
             <a href="ayuda.html" title="Consultar la ayuda del sitio" aria-current="page">Ayuda</a>
         </nav>
     </header>
+    <search aria-label="Buscador">
+        <label for="busqueda">
+            <img src="multimedia/buscador.png" alt="icono lupa" />
+        </label>
+        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+    </search>
     <nav aria-label="migas">
-    <ol>
-        <li><a href="index.html">Inicio</a> | </li>
-        <li>Ayuda</li>
-    </ol>
-</nav>
-        <main>
-    <h2>Ayuda</h2>
+        <ol>
+            <li><a href="index.html">Inicio</a> | </li>
+            <li>Ayuda</li>
+        </ol>
+    </nav>
 
-    <section>
-        <h3> Inicio </h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-            voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-            proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-    </section>
 
-    <section>
-        <h3> Ciclista </h3>
-        <p>La página del ciclista presenta los datos personales de Carlos Rodriguez, información de sus equipos y 
-            datos de la temporada 2025. Su fotografía se adapta a móviles, tabletas y pantallas de escritorio.
-             La sección Multimedia incluye un vídeo de presentación del equipo con imagen de portada y un audio con controles 
-             de reproducción.</p>
-    </section>
+    <main>
+        <h2>Ayuda</h2>
 
-    <section>
-        <h3> Equipo </h3>
-        <p>La página del equipo muestra la alineación de NETCOMPANY INEOS CYCLING TEAM mediante ocho
-             tarjetas provisionales. Cada tarjeta contiene un nombre, un icono genérico, un dorsal, 
-             una fecha de nacimiento y una nacionalidad. Los datos temporales se sustituirán por los de los corredores 
-             cuando se incorporen al proyecto.</p>
-    </section>
+        <section>
+            <h3> Inicio </h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+                proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        </section>
 
-    <section>
-        <h3> Etapa </h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-            voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-            proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-    </section>
+        <section>
+            <h3> Ciclista </h3>
+            <p>La página del ciclista presenta los datos personales de Carlos Rodriguez, información de sus equipos y
+                datos de la temporada 2025. Su fotografía se adapta a móviles, tabletas y pantallas de escritorio.
+                La sección Multimedia incluye un vídeo de presentación del equipo con imagen de portada y un audio con
+                controles
+                de reproducción.</p>
+        </section>
 
-    <section>
-        <h3> Meteorología </h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-            voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-            proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-    </section>
+        <section>
+            <h3> Equipo </h3>
+            <p>La página del equipo muestra la alineación de NETCOMPANY INEOS CYCLING TEAM mediante ocho
+                tarjetas provisionales además de la información básica del equipo, como puede ser director deportivo,
+                lugar del equipo
+                y código UCI. Cada tarjeta contiene un nombre, un icono genérico, un dorsal,
+                una fecha de nacimiento y una nacionalidad. Los datos temporales se sustituirán por los de los
+                corredores
+                cuando se incorporen al proyecto.</p>
+        </section>
 
-    <section>
-        <h3> Clasificaciones </h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-            voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-            proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-    </section>
+        <section>
+            <h3> Etapa </h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+                proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        </section>
 
-    <section>   
-        <h3> Juegos </h3>
-        <p>La página muestra un formulario con pregunas que se relacionan con la etapa que se describe en la sección de Etapa.
-            En dicho formulario hay 9 preguntas que has de contestar correctamente además de tener que describir
-            con tus palabras la etapa e introducir tu nombre.</p>
-    </section>
+        <section>
+            <h3> Meteorología </h3>
+            <p>Actualmente se ve la siguiente información de Vall D'Alba : el nombre de la ciudad,
+                el país, la población y sus coordenadas.
+            </p>
+        </section>
 
-    <section>
-        <h3> Ayuda </h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-            voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-            proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-    </section>
+        <section>
+            <h3> Clasificaciones </h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+                proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        </section>
+
+        <section>
+            <h3> Juegos </h3>
+            <p>La página muestra un formulario con pregunas que se relacionan con la etapa que se describe en la sección
+                de Etapa.
+                En dicho formulario hay 9 preguntas que has de contestar correctamente además de tener que describir
+                con tus palabras la etapa e introducir tu nombre.</p>
+        </section>
+
+        <section>
+            <h3> Ayuda </h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+                proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        </section>
     </main>
 
-<footer>
-    <p>Sergio García Santamarina</p>
-    <address>
-        <a href="mailto:UO294636@uniovi.es">UO294636@uniovi.es</a>
-    </address>
-</footer>
+    <footer>
+        <p>Sergio García Santamarina</p>
+        <address>
+            <a href="mailto:UO294636@uniovi.es">UO294636@uniovi.es</a>
+        </address>
+    </footer>
 </body>
 
 </html>

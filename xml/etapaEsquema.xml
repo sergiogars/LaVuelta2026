@@ -36,13 +36,13 @@
 
 
   <fotografias>
-    <fotografia archivo="../multimedia/Salida.jpg" descripcion="Lugar de Salida de la etapa"/>
+    <fotografia archivo="multimedia/Salida.jpg" descripcion="Lugar de Salida de la etapa"/>
   </fotografias>
   <videos>
-    <video archivo="../multimedia/videoEtapa7.mp4" descripcion="Vídeo de la etapa"/>
+    <video archivo="multimedia/videoEtapa7.mp4" descripcion="Vídeo de la etapa"/>
   </videos>
   <sonidos>
-    <sonido archivo="../multimedia/podcastEtapa7.mp3" descripcion="Podcast de la etapa"/>
+    <sonido archivo="multimedia/podcastEtapa7.mp3" descripcion="Podcast de la etapa"/>
   </sonidos>
 
   <hitos>
