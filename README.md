@@ -8,7 +8,7 @@ caso concreto se habla y se informa de la Etapa número 7.
 
 Como bonus adicional, se cuenta con una sección de juegos donde actualmente hay un cuestionario sobre la información de la etapa de esta web.
 
-Actualmente esta desplegado en [Github Pages]([https://sergiogars.github.io/SEW/](https://sergiogars.github.io/LaVuelta2026/)).
+Actualmente esta desplegado en [Github Pages]([https://sergiogars.github.io/SEW/](https://sergiogars.github.io/LaVuelta2026/ ).
 
 ## Tecnologías utilizadas
 Se usaron tanto JavaScript, CSS y HTML5 para la parte web y Python para tratar los XML y sacar la información e informes necesarios para completar la práctica, como pueden ser los pdfs de Altimetría y Planimetría, y se comprobó la usabilidad, adaptabilidad y accesibilidad con los estándares web actuales para [HTML5](https://validator.w3.org/nu/#file),
