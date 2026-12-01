@@ -134,6 +134,11 @@ nav[aria-label="migas"] {
     padding-inline: 1em;
 }
 
+/* Especificidad: 003 */
+main > section > pre {
+    overflow-x: auto;
+}
+
 @media (max-width: 1024px) {
 
     /* Especificidad: 002 */
