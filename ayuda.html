@@ -32,17 +32,23 @@
             <a href="equipo.html" title="Consultar la información de NETCOMPANY INEOS CYCLING TEAM">Equipo</a>
             <a href="etapa.html" title="Consultar la información de la etapa">Etapa</a>
             <a href="meteorologia.html" title="Consultar la meteorología">Meteorología</a>
-            <a href="clasificaciones.html" title="Consultar las clasificaciones">Clasificaciones</a>
+            <a href="clasificaciones.php" title="Consultar las clasificaciones">Clasificaciones</a>
             <a href="juegos.html" title="Acceder a los juegos">Juegos</a>
             <a href="ayuda.html" title="Consultar la ayuda del sitio" aria-current="page">Ayuda</a>
         </nav>
     </header>
-    <search aria-label="Buscador">
-        <label for="busqueda">
-            <img src="multimedia/buscador.png" alt="icono lupa" />
-        </label>
-        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
-    </search>
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Acceder a la administración">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
     <nav aria-label="migas">
         <ol>
             <li><a href="index.html">Inicio</a> | </li>
@@ -101,11 +107,10 @@
 
         <section>
             <h3> Clasificaciones </h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-                voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-                proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>En Clasificaciones puedes consultar los resultados de la última etapa cargada.
+                Primero se muestra el orden de llegada de los ciclistas en esa etapa.
+                Después aparecen la clasificación general individual y la clasificación
+                general por equipos acumuladas hasta esa etapa.</p>
         </section>
 
         <section>

@@ -18,17 +18,17 @@ section:has(> picture) {
 }
 
 /* Especificidad: 003 */
-section:has(> picture) > h3 {
+section:has(> picture)>h3 {
     flex-basis: 100%;
 }
 
 /* Especificidad: 003 */
-section:has(> picture) > picture {
+section:has(> picture)>picture {
     order: 1;
 }
 
 /* Especificidad: 003 */
-section:has(> picture) > ul {
+section:has(> picture)>ul {
     order: 2;
     list-style: none;
 }
@@ -51,7 +51,7 @@ section:has(> article) {
 }
 
 /* Especificidad: 003 */
-section:has(> article) > h3 {
+section:has(> article)>h3 {
     grid-column: 1 / -1;
 }
 
@@ -62,7 +62,7 @@ body {
     display: grid;
     grid-template-areas:
         "cabecera"
-        "buscador"
+        "herramientas"
         "migas"
         "contenido"
         "pie";
@@ -70,7 +70,7 @@ body {
 }
 
 /* Especificidad: 002 */
-body > header {
+body>header {
     grid-area: cabecera;
     display: flex;
     justify-content: space-between;
@@ -78,29 +78,33 @@ body > header {
 }
 
 /* Especificidad: 0-0-2 */
-header > button {
+header>button {
     display: none;
 }
 
-/* Especificidad: 0-0-1 */
-search {
-    grid-area: buscador;
+/* Especificidad: 002 */
+div:has(search) {
+    grid-area: herramientas;
+    column-gap: 0.5em;
+    display: flex;
     justify-self: end;
-    padding: 0.25em;
-    margin: 0.5em 1em;
-    border: 0.1em solid ;
+}
+
+/* Especificidad: 001 */
+search {
+    border: 0.1em solid;
 }
 
 /* Especificidad: 003 */
-body > search + nav {
+body > div + nav {
     grid-area: migas;
 }
 
 /* Especificidad: 002 */
-body > main {
+body>main {
     grid-area: contenido;
     min-width: 0;
-     padding: 0 1em 1em;
+    padding: 0 1em 1em;
 }
 
 /* Especificidad: 001 */
@@ -110,7 +114,7 @@ img {
 }
 
 /* Especificidad: 002 */
-body > footer {
+body>footer {
     grid-area: pie;
     display: flex;
     flex-direction: column;
@@ -119,32 +123,40 @@ body > footer {
 }
 
 /* Especificidad: 0-0-2 */
-main > section > div {
+main>section>div {
     width: 100%;
     height: 60vh;
 }
 
+/* Especificidad: 002, 011 */
+div:has(search),
+nav[aria-label="migas"] {
+    padding-inline: 1em;
+}
+
 @media (max-width: 1024px) {
+
     /* Especificidad: 002 */
     section:has(> article) {
         /* ADVERTENCIA: en tabletas se pasa de cuatro a dos columnas. */
         grid-template-columns: repeat(2, 1fr);
     }
 
-    /* Especificidad: 002 */
-    body > header {
+    /* Especificidad: 002, 002 */
+    body>header,
+    div:has(search) {
         flex-direction: column;
     }
 
     /* Especificidad: 0-0-2 */
-    header > button {
+    header>button {
         /* ADVERTENCIA: el botón pasa de oculto en escritorio a visible en tabletas. */
         display: block;
         margin-bottom: 0.75em;
     }
 
     /* Especificidad: 003 */
-    body > header > nav {
+    body>header>nav {
         display: none;
         width: 100%;
     }
@@ -158,6 +170,7 @@ main > section > div {
 }
 
 @media (max-width: 768px) {
+
     /* Especificidad: 002 */
     section:has(> article) {
         /* ADVERTENCIA: en móviles se pasa de dos columnas a una. */
@@ -165,24 +178,24 @@ main > section > div {
     }
 
     /* Especificidad: 0-0-3 */
-    article h2 + img {
+    article h2+img {
         width: 100%;
     }
 
     /* Especificidad: 002 */
     main a {
-    overflow-wrap: anywhere;
-}
+        overflow-wrap: anywhere;
+    }
 
     /* Especificidad: 0-0-2 */
-    header > button {
+    header>button {
         /* ADVERTENCIA: P9 pide display y margin-bottom en ambas media queries. */
         display: block;
         margin-bottom: 0.75em;
     }
 
     /* Especificidad: 003 */
-    body > header > nav {
+    body>header>nav {
         /* ADVERTENCIA: P9 pide ocultar el menú cerrado en ambas media queries. */
         display: none;
     }
@@ -197,7 +210,7 @@ main > section > div {
     }
 
     /* Especificidad: 003 */
-    body > search + nav {
+    body > div + nav {
         display: none;
     }
 
@@ -239,7 +252,7 @@ form {
 }
 
 /* Especificidad: 002 */
-form > fieldset {
+form>fieldset {
     display: flex;
     flex-direction: column;
     gap: 0.5em;
@@ -248,19 +261,19 @@ form > fieldset {
 }
 
 /* Especificidad: 003 */
-form > fieldset > label {
+form>fieldset>label {
     margin-top: 0.5em;
 }
 
 /* Especificidad: 003 */
-form > fieldset > input,
-form > fieldset > select,
-form > fieldset > textarea {
+form>fieldset>input,
+form>fieldset>select,
+form>fieldset>textarea {
     align-self: flex-start;
 }
 
 /* Especificidad: 003 */
-form > fieldset > fieldset {
+form>fieldset>fieldset {
     display: flex;
     flex-direction: column;
     gap: 0.5em;
@@ -269,6 +282,6 @@ form > fieldset > fieldset {
 }
 
 /* Especificidad: 003 */
-form > fieldset > button {
+form>fieldset>button {
     align-self: center;
 }

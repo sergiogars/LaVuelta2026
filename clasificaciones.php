@@ -1,3 +1,12 @@
+<?php
+declare(strict_types=1);
+
+require_once __DIR__ . '/php/controladorClasificaciones.php';
+
+$controlador = new ControladorClasificaciones();
+$contenidoMain = $controlador->obtenerContenidoMain();
+?>
+
 <!DOCTYPE HTML>
 
 <html lang="es">
@@ -32,17 +41,23 @@
             <a href="equipo.html" title="Consultar la información de NETCOMPANY INEOS CYCLING TEAM">Equipo</a>
             <a href="etapa.html" title="Consultar la información de la etapa">Etapa</a>
             <a href="meteorologia.html" title="Consultar la meteorología">Meteorología</a>
-            <a href="clasificaciones.html" title="Consultar las clasificaciones" aria-current="page">Clasificaciones</a>
+            <a href="clasificaciones.php" title="Consultar las clasificaciones" aria-current="page">Clasificaciones</a>
             <a href="juegos.html" title="Acceder a los juegos">Juegos</a>
             <a href="ayuda.html" title="Consultar la ayuda del sitio">Ayuda</a>
         </nav>
     </header>
+    <div>
     <search aria-label="Buscador">
         <label for="busqueda">
-            <img src="multimedia/buscador.png" alt="icono lupa" />
+            <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
         </label>
         <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
     </search>
+    <a href="php/admin.php" title="Acceder a la administración">
+        <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+        Admin
+    </a>
+    </div>
     <nav aria-label="migas">
         <ol>
             <li><a href="index.html">Inicio</a> | </li>
@@ -51,7 +66,7 @@
     </nav>
 
     <main>
-        <h2>Clasificaciones</h2>
+        <?= $contenidoMain ?>
     </main>
     <footer>
         <p>Sergio García Santamarina</p>

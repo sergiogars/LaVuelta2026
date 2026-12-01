@@ -70,19 +70,19 @@ header a[aria-current="page"] {
 }
 
 /* Especificidad: 013 */
-header + nav[aria-label="migas"] > ol {
+div + nav[aria-label="migas"] > ol {
     font-size: 0.9em;
     list-style: none;
     padding-left: 0;
 }
 
 /* Especificidad: 014 */
-header + nav[aria-label="migas"] > ol > li {
+div + nav[aria-label="migas"] > ol > li {
     display: inline;
 }
 
 /* Especificidad: 024 */
-header + nav[aria-label="migas"] > ol > li:last-child {
+div + nav[aria-label="migas"] > ol > li:last-child {
     font-weight: bold;
 }
 
