@@ -88,6 +88,7 @@ div:has(search) {
     column-gap: 0.5em;
     display: flex;
     justify-self: end;
+    margin-block-start: 0.5em;
 }
 
 /* Especificidad: 001 */
